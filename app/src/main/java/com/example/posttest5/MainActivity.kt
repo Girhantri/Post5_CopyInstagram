@@ -57,10 +57,18 @@ class MainActivity : AppCompatActivity() {
         // === SETUP STORY (Horizontal RecyclerView) ===
         val recyclerViewStory = findViewById<RecyclerView>(R.id.recyclerViewStory)
         val storyList = listOf(
-            Story("Cerita Anda", "android.resource://${packageName}/${R.drawable.profile_circle_bg}"),
-            Story("JagoanHelm", "android.resource://${packageName}/${R.drawable.bg_story}"),
-            Story("Andra", "android.resource://${packageName}/${R.drawable.ic_launcher_foreground}")
+            Story("FotoBaru", "android.resource://${packageName}/${R.drawable.story1}"),
+            Story("FotoBaru", "android.resource://${packageName}/${R.drawable.story1}"),
+            Story("FotoBaru", "android.resource://${packageName}/${R.drawable.story1}"),
+            Story("FotoBaru", "android.resource://${packageName}/${R.drawable.story1}"),
+            Story("FotoBaru", "android.resource://${packageName}/${R.drawable.story1}"),
+            Story("FotoBaru", "android.resource://${packageName}/${R.drawable.story1}"),
+            Story("FotoBaru", "android.resource://${packageName}/${R.drawable.story1}"),
+            Story("FotoBaru", "android.resource://${packageName}/${R.drawable.story1}"),
+            Story("FotoBaru", "android.resource://${packageName}/${R.drawable.story1}")
+
         )
+
 
         val storyAdapter = StoryAdapter(storyList)
         recyclerViewStory.adapter = storyAdapter
